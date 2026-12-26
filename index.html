@@ -4,10 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>נטלי קליינמן | מזוג למשפחה</title>
-<meta name="description" content="סדנת הכנה זוגית להורות לזוגות בהריון הראשון. כי הורות טובה מתחילה בזוגיות.">
+<meta name="description" content="ייעוץ זוגי והדרכת הורים, מההכנה להורות ועד גיל ההתבגרות. כי הורות טובה מתחילה בזוגיות.">
 <meta property="og:title" content="נטלי קליינמן | מזוג למשפחה">
-<meta property="og:description" content="הורות טובה מתחילה בזוגיות. סדנת הכנה זוגית להורות לזוגות בהריון הראשון.">
-<meta property="og:image" content="images/hero.jpg">
+<meta property="og:description" content="הורות טובה מתחילה בזוגיות. ייעוץ זוגי והדרכת הורים, מההכנה להורות ועד גיל ההתבגרות.">
+<meta property="og:image" content="https://nathaliekleinman.github.io/images/hero.jpg">
+<meta property="og:url" content="https://nathaliekleinman.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%233BA7A6'/%3E%3Ctext x='32' y='45' font-size='38' font-weight='700' font-family='Arial' text-anchor='middle' fill='white'%3E%D7%A0%3C/text%3E%3C/svg%3E">
 <meta property="og:locale" content="he_IL">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +22,7 @@ body{margin:0;background:#FBF8F3}
 a{color:#1D6B6D}a:hover{color:#2B3A3B}
 .btn{transition:transform .2s ease,box-shadow .2s ease}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(29,107,109,.25)}
 .lift{transition:transform .25s ease}.lift:hover{transform:translateY(-6px) rotate(-.6deg)}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #3BA7A6;outline-offset:2px}
+a:focus-visible,button:focus-visible{outline:3px solid #3BA7A6;outline-offset:2px}
 @keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 @keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(-1deg)}}
 @keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.2)}100%{transform:scale(1)}}
@@ -28,7 +32,17 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #3B
 .a1{animation:up .8s ease both}.a2{animation:up .8s .15s ease both}.a3{animation:up .8s .3s ease both}.a4{animation:up .8s .45s ease both}
 .float{animation:float 6s ease-in-out infinite}.pop{animation:pop .45s ease both}.blink{animation:blink 1.8s ease-in-out infinite}
 .mark{background:linear-gradient(#D2C2E6,#D2C2E6) no-repeat 100% 88%;background-size:100% 40%;animation:mark 1s .7s ease both}
-@media (max-width:700px){.navlink{display:none}}
+.nav{display:flex;gap:8px 26px;font-weight:600;font-size:17px}.nav a{text-decoration:none;padding:8px 0;white-space:nowrap}.cta{margin-inline-start:auto}
+@media (max-width:820px){.nav{order:3;width:100%;justify-content:space-between;gap:8px;font-size:15px;border-top:1px solid #EADFD6;padding-top:6px}}
+.pathgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.pathcard{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:10px;align-content:start}
+.whengrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}.whencard{background:#fff;border:1px solid #EADFD6;border-radius:28px;padding:26px 24px;display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:12px;align-content:start;justify-items:start}
+.startcard{background:#fff;border:1px solid #EADFD6;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:24px}.startcard:target{outline:4px solid #3BA7A6;outline-offset:4px}
+.thumb{position:relative;display:block}.thumb img{display:block;width:100%;aspect-ratio:10/7;object-fit:cover}
+.play{position:absolute;inset-inline-start:18px;bottom:-24px;width:56px;height:56px;border-radius:50%;border:4px solid #fff;display:flex;align-items:center;justify-content:center;transition:transform .2s}.thumb:hover .play{transform:scale(1.1)}
+#quotes{display:grid;background:#EFE7DE;border-radius:32px;padding:clamp(24px,4vw,52px) clamp(16px,4vw,48px)}.q{grid-area:1/1;display:flex;gap:clamp(20px,4vw,48px);align-items:center;justify-content:center;min-height:190px;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .6s ease,transform .6s ease,visibility .6s}.q img{display:block;flex:0 1 auto;min-width:0;max-width:min(100%,460px);height:auto;filter:drop-shadow(0 2px 5px rgba(43,58,59,.16))}@media (min-width:820px){.q img{max-width:calc(50% - 24px)}}
+.q.on{opacity:1;visibility:visible;transform:none}
+.dot{width:32px;height:32px;padding:0;border:0;background:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}.dot::before{content:"";width:10px;height:10px;border-radius:50%;background:#B9C9C8;transition:all .25s}.dot[aria-current=true]::before{width:24px;border-radius:9px;background:#1D6B6D}
 .ticker{display:flex;width:max-content;animation:ticker 28s linear infinite}
 @supports (animation-timeline: view()){.reveal{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 40%}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
@@ -37,18 +51,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #3B
 <body>
 <div dir="rtl" style="direction: rtl; text-align: right; font-family: 'Assistant', system-ui, sans-serif; color: #2B3A3B; background: #FBF8F3; font-size: 18px; line-height: 1.6; overflow-x: clip">
 
-<header style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<header style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 40px">
 <a href="#top" style="text-decoration: none; display: flex; align-items: center; gap: 10px">
 <span style="width: 40px; height: 40px; border-radius: 50%; background: #3BA7A6; color: #FFFFFF; font-family: 'Rubik', sans-serif; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; font-size: 18px">נ</span>
 <span style="display: flex; flex-direction: column; line-height: 1.1"><span style="font-family: 'Rubik', sans-serif; font-weight: 700; font-size: 21px; color: #1D6B6D">נטלי קליינמן</span><span style="font-size: 14px; color: #5E6B6C">מזוג למשפחה</span></span>
 </a>
-<nav style="display: flex; flex-wrap: wrap; gap: 22px; align-items: center; font-weight: 600; font-size: 16px">
-<a class="navlink" href="#workshop" style="text-decoration: none">הסדנה</a>
-<a class="navlink" href="#paths" style="text-decoration: none">איפה אתם במסע</a>
-<a class="navlink" href="#about" style="text-decoration: none">עליי</a>
-<a class="navlink" href="#faq" style="text-decoration: none">שאלות</a>
-<a href="#guide" class="btn" style="text-decoration: none; background: #1D6B6D; color: #FFFFFF; padding: 11px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">להתחיל עכשיו</a>
+<nav aria-label="ניווט" class="nav">
+<a href="#paths">למי זה מתאים</a>
+<a href="#guide">מדריכים חינמיים</a>
+<a href="#about">עליי</a>
+<a href="#when">מתי לבוא</a>
 </nav>
+<a href="https://ig.me/m/nathalie_kleinman" class="btn cta" style="text-decoration: none; background: #1D6B6D; color: #FFFFFF; font-weight: 600; font-size: 16px; padding: 11px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">כתבו לי</a>
 </header>
 
 <main>
@@ -65,7 +79,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #3B
 <a href="#paths" class="btn" style="text-decoration: none; background: #FFFFFF; color: #1D6B6D; border: 2px solid #1D6B6D; font-weight: 700; padding: 13px 28px; border-radius: 999px; min-height: 54px; box-sizing: border-box; display: inline-flex; align-items: center; font-size: 19px">כבר הורים? ←</a>
 </div>
 <div class="a4" style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 15px; color: #5E6B6C">
-<span><strong style="color: #1D6B6D">MA</strong> בייעוץ משפחה</span>
+<span><strong style="color: #1D6B6D">תואר שני</strong> בייעוץ משפחה</span>
 <span>בוגרת <strong style="color: #1D6B6D">מכון אדלר</strong></span>
 </div>
 </div>
@@ -88,14 +102,24 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #3B
 <div class="ticker" id="ticker"></div>
 </div>
 
-<section class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<section id="paths" class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
+<h2 style="font-family: 'Rubik', sans-serif; font-weight: 800; font-size: clamp(34px, 4vw, 50px); line-height: 1.08; color: #1D6B6D; margin: 0 0 12px">איפה אתם במסע?</h2>
+<p style="margin: 0 0 32px; color: #5E6B6C">מההריון הראשון ועד ההורות לילדים בכל גיל.</p>
+<div id="pathcards" class="pathgrid"></div>
+<div style="margin-top: 16px; background: #FFFFFF; border: 1px solid #EADFD6; border-radius: 28px; padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between">
+<div><strong style="font-family: 'Rubik', sans-serif; color: #1D6B6D; font-size: 20px">לארגונים ולקהילות</strong><br><span style="font-size: 16px">רוצים הרצאה או סדנה לעובדים? הרצאת "זוגיות בהורות", סדנאות ו"בוסט לקשר" בנופשי חברה. כתבו לי, ונתאם.</span></div>
+<a href="https://ig.me/m/nathalie_kleinman" style="font-weight: 700">כתבו לי ←</a>
+</div>
+</section>
+
+<section class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 96px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
 <div style="flex: 1 1 360px; min-width: 0">
 <h2 style="font-family: 'Rubik', sans-serif; font-weight: 800; font-size: clamp(34px, 4vw, 50px); line-height: 1.08; color: #1D6B6D; margin: 0 0 12px">מה אני מאמינה</h2>
 <p style="margin: 0 0 20px">קריירה, לחץ, לילות בלי שינה ותחושה שכל אחד עושה יותר. העשור של הקמת משפחה הוא אחד העמוסים בחיים. וכשהבסיס הזוגי חזק, הכול קל יותר.</p>
 <img src="images/coffee.jpg" alt="נטלי שותה קפה במטבח" loading="lazy" style="display: block; width: 100%; max-width: 420px; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 22%; border-radius: 28px">
 </div>
 <div style="flex: 1 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px">
-<div class="lift" style="background: #A9DAD8; border-radius: 24px; padding: 24px; display:flex; flex-direction:column; gap:8px"><div style="font-family: 'Rubik', sans-serif; font-weight: 700; font-size: 21px; line-height:1.25; color: #1D6B6D">מתכוננים יחד לתפקיד הכי חשוב.</div><div style="font-size: 16px">הכנה לפני שהשינוי מגיע נותנת בסיס לשנים. ובכל שלב אפשר לעצור ולבנות מחדש.</div><div style="margin-top:auto; padding-top:10px; border-top:1px solid rgba(29,107,109,.18); font-size:15px"><strong style="color:#1D6B6D">אצלי מתרגלים:</strong> בונים יחד תוכנית זוגית להורות.</div></div>
+<div class="lift" style="background: #A9DAD8; border-radius: 24px; padding: 24px; display:flex; flex-direction:column; gap:8px"><div style="font-family: 'Rubik', sans-serif; font-weight: 700; font-size: 21px; line-height:1.25; color: #1D6B6D">מתכוננים יחד לתפקיד הכי חשוב.</div><div style="font-size: 16px">הכנה לפני שהשינוי מגיע נותנת בסיס לשנים. ובכל שלב אפשר לעצור ולבנות מחדש.</div><div style="margin-top:auto; padding-top:10px; border-top:1px solid rgba(29,107,109,.18); font-size:15px"><strong style="color:#1D6B6D">אצלי מתרגלים:</strong> לדבר על ההורות עוד לפני שהיא מתחילה.</div></div>
 <div class="lift" style="background: #D2C2E6; border-radius: 24px; padding: 24px; display:flex; flex-direction:column; gap:8px"><div style="font-family: 'Rubik', sans-serif; font-weight: 700; font-size: 21px; line-height:1.25; color: #1D6B6D">תקשורת מקרבת היא הבסיס לזוגיות טובה.</div><div style="font-size: 16px">אף אחד לא קורא מחשבות, גם לא מי שאוהב אותנו.</div><div style="margin-top:auto; padding-top:10px; border-top:1px solid rgba(29,107,109,.18); font-size:15px"><strong style="color:#1D6B6D">אצלי מתרגלים:</strong> להגיד בקול מה צריך, בלי האשמות.</div></div>
 <div class="lift" style="background: #F5EBC4; border-radius: 24px; padding: 24px; display:flex; flex-direction:column; gap:8px"><div style="font-family: 'Rubik', sans-serif; font-weight: 700; font-size: 21px; line-height:1.25; color: #1D6B6D">מה שחשוב לי לא בהכרח חשוב לך, ושנינו צודקים.</div><div style="font-size: 16px">כל אחד מגיע מבית אחר.</div><div style="margin-top:auto; padding-top:10px; border-top:1px solid rgba(29,107,109,.18); font-size:15px"><strong style="color:#1D6B6D">אצלי מתרגלים:</strong> לגלות מה כל אחד מביא מהבית, ולבנות את הדרך שלכם.</div></div>
 <div class="lift" style="background: #E8CACA; border-radius: 24px; padding: 24px; display:flex; flex-direction:column; gap:8px"><div style="font-family: 'Rubik', sans-serif; font-weight: 700; font-size: 21px; line-height:1.25; color: #1D6B6D">צוות, לא תחרות.</div><div style="font-size: 16px">בבית שבו כולם צוות, אף אחד לא סופר.</div><div style="margin-top:auto; padding-top:10px; border-top:1px solid rgba(29,107,109,.18); font-size:15px"><strong style="color:#1D6B6D">אצלי מתרגלים:</strong> לעבור מ"מי עשה יותר" ל"מה הבית צריך עכשיו".</div></div>
@@ -105,11 +129,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #3B
 <section id="workshop" style="background: #DDF0EF">
 <div class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 1 1 440px; min-width: 0">
-<span style="display: inline-block; background: #1D6B6D; color: #FFFFFF; font-weight: 700; font-size: 15px; padding: 6px 16px; border-radius: 999px">סדנת הדגל · מאז 2019</span>
+<span style="display: inline-block; background: #1D6B6D; color: #FFFFFF; font-weight: 700; font-size: 15px; padding: 6px 16px; border-radius: 999px">סדנת הדגל</span>
 <h2 style="font-family: 'Rubik', sans-serif; font-weight: 900; font-size: clamp(40px, 5vw, 64px); line-height: 1; color: #1D6B6D; margin: 14px 0 18px">מזוג למשפחה</h2>
-<p style="font-size: 22px; font-weight: 700; margin: 0 0 18px; line-height:1.45">לפני שהתינוק מגיע, מגלים יחד את הפערים שעוד לא דיברתם עליהם, ויוצאים עם תוכנית זוגית לשנה הראשונה.</p>
+<p style="font-size: 22px; font-weight: 700; margin: 0 0 18px; line-height:1.45">לפני שהתינוק מגיע, מגלים יחד את הפערים שעוד לא דיברתם עליהם, ויוצאים עם כלים לשנה הראשונה.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px">
-<span style="background: #FFFFFF; border-radius: 999px; padding: 8px 16px; font-weight: 600; font-size: 16px">לזוגות בהריון הראשון</span>
+<span style="background: #FFFFFF; border-radius: 999px; padding: 8px 16px; font-weight: 600; font-size: 16px">לזוגות בהריון הראשון, רצוי בשליש האחרון</span>
 <span style="background: #FFFFFF; border-radius: 999px; padding: 8px 16px; font-weight: 600; font-size: 16px">מפגש אחד · כשעתיים וחצי</span>
 <span style="background: #FFFFFF; border-radius: 999px; padding: 8px 16px; font-weight: 600; font-size: 16px">זום, קבוצה או פרטי</span>
 </div>
@@ -128,20 +152,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #3B
 </div>
 </section>
 
-<section id="paths" class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
-<h2 style="font-family: 'Rubik', sans-serif; font-weight: 800; font-size: clamp(34px, 4vw, 50px); line-height: 1.08; color: #1D6B6D; margin: 0 0 12px">איפה אתם במסע?</h2>
-<p style="margin: 0 0 32px; color: #5E6B6C">מההריון הראשון ועד ההורות לילדים בכל גיל.</p>
-<div id="pathcards" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px"></div>
-<div style="margin-top: 16px; background: #FFFFFF; border: 1px solid #EADFD6; border-radius: 28px; padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between">
-<div><strong style="font-family: 'Rubik', sans-serif; color: #1D6B6D; font-size: 20px">לארגונים ולקהילות</strong><br><span style="font-size: 16px">רוצים הרצאה או סדנה לעובדים? הרצאת "זוגיות בהורות", סדנאות ו"בוסט לקשר" בנופשי חברה. כתבו לי, ונתאם.</span></div>
-<a href="https://ig.me/m/nathalie_kleinman" style="font-weight: 700">כתבו לי ←</a>
-</div>
-</section>
-
-<section id="guide" class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 96px">
+<section id="guide" class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
 <h2 style="font-family: 'Rubik', sans-serif; font-weight: 800; font-size: clamp(34px, 4vw, 50px); line-height: 1.08; color: #1D6B6D; margin: 0 0 12px">להתחיל כבר עכשיו</h2>
-<p style="margin: 0 0 28px; color: #5E6B6C">סרטון קצר ומדריך שמשלים אותו. אפשר להתחיל כבר הערב.</p>
-<div id="startcards" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px"></div>
+<p style="margin: 0 0 28px; color: #5E6B6C">מדריכים קצרים שכתבתי, בחינם. קחו, נסו בבית, וספרו לי איך הלך.</p>
+<div id="startcards" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px"></div>
 </section>
 
 <section id="about" style="background: #CFEBE7">
@@ -152,20 +166,22 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #3B
 <div style="flex: 1 1 480px; min-width: 0">
 <h2 style="font-family: 'Rubik', sans-serif; font-weight: 800; font-size: clamp(34px, 4vw, 50px); color: #1D6B6D; margin: 0 0 16px">היי, אני נטלי</h2>
 <p style="margin: 0 0 14px; max-width: 460px">יועצת משפחה, בוגרת תואר שני בייעוץ משפחה ובוגרת מכון אדלר. נשואה לנאור ואמא לשלושה.</p>
-<p style="margin: 0 0 22px; max-width: 460px">אחרי ההריון הראשון הבנתי שנאור ואני התכוננו בעיקר ללידה, ולא להורות. כתבתי סדנה לזוגות, והיא חיכתה במגירה. בהריון השלישי, שוב בסיכון, סיפרתי עליה לאחראית המרפאה, והיא הציעה לי להעביר אותה לזוגות שמתכוננים ללידה. מאז אני מלווה זוגות והורים במעבר מזוג למשפחה.</p>
+<p style="margin: 0 0 22px; max-width: 460px">אחרי ההריון הראשון הבנתי שנאור ואני התכוננו בעיקר ללידה, ולא להורות. כתבתי סדנה לזוגות, והיא חיכתה במגירה. בהריון השלישי, שוב בסיכון, סיפרתי עליה לאחראית המרפאה, והיא הציעה לי להעביר אותה לזוגות שמתכוננים ללידה. מאז 2019 אני מלווה זוגות והורים במעבר מזוג למשפחה.</p>
 <a href="https://www.instagram.com/nathalie_kleinman" class="btn" style="text-decoration: none; background: #1D6B6D; color: #FFFFFF; font-weight: 700; padding: 14px 28px; border-radius: 999px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center">בואו נכיר באינסטגרם</a>
 </div>
 </div>
 </section>
 
-<section id="faq" class="reveal" style="max-width: 900px; margin: 0 auto; padding: 96px 24px">
-<h2 style="font-family: 'Rubik', sans-serif; font-weight: 800; font-size: clamp(34px, 4vw, 50px); color: #1D6B6D; margin: 0 0 24px">שאלות שזוגות שואלים</h2>
-<div id="faqs"></div>
+<section class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 0">
+<h2 style="font-family: 'Rubik', sans-serif; font-weight: 800; font-size: clamp(34px, 4vw, 50px); line-height: 1.08; color: #1D6B6D; margin: 0 0 12px">מה כתבו לי אחרי הסדנאות</h2>
+<div id="quotes" style="margin-top: 24px"></div>
+<div style="display:flex;align-items:center;margin-top:14px"><div id="qdots" style="display:flex"></div></div>
 </section>
-<section class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 96px">
-<h2 style="font-family: 'Rubik', sans-serif; font-weight: 800; font-size: clamp(34px, 4vw, 50px); line-height: 1.08; color: #1D6B6D; margin: 0 0 12px">מה כתבו לי אחרי הסדנה</h2>
-<p style="margin: 0 0 28px; color: #5E6B6C">הודעות אמיתיות, בלי שמות.</p>
-<div style="columns: 3 260px; column-gap: 14px"><img src="images/t1.jpg" alt="הודעת תודה בוואטסאפ אחרי סדנה" style="display:block;width:100%;border-radius:18px;margin:0 0 14px;break-inside:avoid"><img src="images/t2.jpg" alt="הודעת תודה בוואטסאפ אחרי סדנה" style="display:block;width:100%;border-radius:18px;margin:0 0 14px;break-inside:avoid"><img src="images/t3.jpg" alt="הודעת תודה בוואטסאפ אחרי סדנה" style="display:block;width:100%;border-radius:18px;margin:0 0 14px;break-inside:avoid"><img src="images/t4.jpg" alt="הודעת תודה בוואטסאפ אחרי סדנה" style="display:block;width:100%;border-radius:18px;margin:0 0 14px;break-inside:avoid"><img src="images/t5.jpg" alt="הודעת תודה בוואטסאפ אחרי סדנה" style="display:block;width:100%;border-radius:18px;margin:0 0 14px;break-inside:avoid"><img src="images/t6.jpg" alt="הודעת תודה בוואטסאפ אחרי סדנה" style="display:block;width:100%;border-radius:18px;margin:0 0 14px;break-inside:avoid"></div>
+
+<section id="when" class="reveal" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
+<h2 style="font-family: 'Rubik', sans-serif; font-weight: 800; font-size: clamp(34px, 4vw, 50px); line-height: 1.08; color: #1D6B6D; margin: 0 0 12px">מתי כדאי לבוא?</h2>
+<p style="margin: 0 0 28px; color: #5E6B6C">לא צריך לחכות שיהיה קשה.</p>
+<div id="whens" class="whengrid"></div>
 </section>
 </main>
 
@@ -176,7 +192,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #3B
 </div>
 <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-wrap: wrap; gap: 12px">
 <a href="https://ig.me/m/nathalie_kleinman" class="btn" style="text-decoration: none; background: #D2C2E6; color: #1D6B6D; font-weight: 800; padding: 14px 26px; border-radius: 999px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center">כתבו לי באינסטגרם</a>
-<a href="https://www.instagram.com/nathalie_kleinman" class="btn" style="text-decoration: none; border: 2px solid #FFFFFF; color: #FFFFFF; font-weight: 700; padding: 12px 24px; border-radius: 999px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center">לפרופיל באינסטגרם</a>
 </div>
 </div>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px 28px; font-size: 14px; opacity: 0.75">© נטלי קליינמן · מזוג למשפחה</div>
@@ -186,39 +201,72 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #3B
 
 <script>
 const words = ['ממקד', 'פוקח עיניים', 'מדויק', 'נקודות למחשבה', 'מעשיר', 'בדיוק מה שהייתי צריכה'];
-const gets = ['תוכנית זוגית כתובה לשנה הראשונה', 'שפה משותפת לרגעים העמוסים', 'כלים מעשיים שאפשר להתחיל בהם כבר בבית'];
+const gets = ['שאלות ומשימות זוגיות להמשך בבית', 'שפה משותפת לרגעים העמוסים', 'כלים מעשיים שאפשר להתחיל בהם כבר בבית'];
 const topics = ['הבית שכל אחד מכם גדל בו', 'חזון הורי משותף', 'דברים ששכחו לספר לכם על השנה הראשונה', 'חלוקת מטלות בלי תחרות', '10 כלים לחיזוק הזוגיות', 'מחשבות על חופשת הלידה'];
 const paths = [
-  { bg: '#A9DAD8', who: 'מחכים לתינוק הראשון · סדנת הדגל', name: 'מזוג למשפחה', d: 'סדנת ההכנה הזוגית להורות. ואחריה, מפגש "מעדכנים גרסה".', href: '#workshop', go: 'לפרטים על הסדנה ←' },
+  { bg: '#A9DAD8', who: 'מחכים לתינוק הראשון', name: 'מזוג למשפחה', d: 'סדנת ההכנה הזוגית להורות. ואחריה, מפגש "מעדכנים גרסה".', href: '#workshop', go: 'לפרטים על הסדנה ←' },
   { bg: '#D2C2E6', who: 'הזוגיות בתוך ההורות', name: 'זוגיות בהורות', d: 'ייעוץ זוגי ותקשורת מקרבת, כדי לחזק את הקשר בתקופה הכי עמוסה.' },
   { bg: '#F5EBC4', who: 'הורים לילדים בכל גיל', name: 'הדרכת הורים', d: 'גבולות, שיתוף פעולה וביטחון, בלי מאבקים. פרטני או בקבוצה.' },
   { bg: '#E8CACA', who: 'לקראת סוף חופשת הלידה', name: 'תכנון סוף חל"ד', d: 'הכנה לחזרה למעגל העבודה, וליווי בדרך.' },
   { bg: '#CFEBE7', who: 'לאבות בשנה הראשונה', name: 'המשימה: אבהות', d: 'כלים לאבות טריים, למצוא את המקום שלהם מהיום הראשון.' }
 ];
+// כל מדריך: id הוא סוף הקישור לשליחה, למשל nathaliekleinman.github.io/#shana. בלי pdf מופיע רק הסרטון.
 const starts = [
-  { bg: '#F5EBC4', topic: 'הדרכת הורים', name: 'ילד שתורם, מרגיש שייך', d: 'במה כל ילד מסוגל לתרום לפי גיל, ומה להגיד כשזה לא יוצא מושלם.', pdf: 'guides/yeled-shetorem.pdf', video: 'https://www.instagram.com/reel/DhI2Tb8oYJb/' },
-  { bg: '#F5EBC4', topic: 'הדרכת הורים', name: 'ישיבה משפחתית', d: '20 דקות לפני חופשה או שינוי בשגרה, כדי שכל אחד ירגיש שותף.', pdf: 'guides/yeshiva-mishpachtit.pdf', video: 'https://www.instagram.com/reel/DblqfFcImqM/' }
+  { id: 'shana', bg: '#D2C2E6', topic: 'זוגיות בהורות', name: 'השנה שלנו', d: 'קפה, 20 דקות ו-3 שאלות, כדי לסכם את השנה ביחד. ומי שרוצה, ממשיך ליעדים ל-2027.', pdf: 'guides/hashana-shelanu.pdf', video: 'https://www.instagram.com/reel/DhVqU63o2YG/', thumb: 'images/reel-shana.jpg' },
+  { id: 'shetorem', bg: '#F5EBC4', topic: 'הדרכת הורים', name: 'ילד שתורם, מרגיש שייך', d: 'במה כל ילד מסוגל לתרום לפי גיל, ומה להגיד כשזה לא יוצא מושלם. גם כשהילדים כבר גדולים.', pdf: 'guides/yeled-shetorem.pdf', video: 'https://www.instagram.com/reel/DhI2Tb8oYJb/', thumb: 'images/reel-shetorem.jpg' },
+  { id: 'yeshiva', bg: '#F5EBC4', topic: 'הדרכת הורים', name: 'ישיבה משפחתית', d: '20 דקות לפני חופשה או שינוי בשגרה, כדי שכל אחד ירגיש שותף.', pdf: 'guides/yeshiva-mishpachtit.pdf', video: 'https://www.instagram.com/reel/DblqfFcImqM/', thumb: 'images/reel-yeshiva.jpg' }
 ];
-const faq = [
-  { q: 'מתי כדאי להגיע לסדנה?', a: 'הכי טוב בשליש האחרון של ההריון הראשון, כשהלידה כבר קרובה אבל עוד יש זמן ופניות לדבר.' },
-  { q: 'בן או בת הזוג שלי לא בטוחים שזה בשבילם', a: 'זה קורה הרבה. ובדרך כלל דווקא מי שהגיעו בהתלהבות מתונה הם אלה שמסכמים בסוף כמה זה היה חשוב.' },
-  { q: 'זה בזום או פנים מול פנים?', a: 'שניהם. יש סדנאות קבוצתיות בזום, ואפשר גם סדנה פרטית לזוג.' },
-  { q: 'איך מתחילים?', a: 'כתבו לי באינסטגרם, ואעדכן אתכם כשייפתחו מועדים. ובינתיים, המדריכים והסרטונים כאן באתר הם מקום טוב להתחיל בו.' }
+const quotes = [
+  { n: 1, w: 672, h: 243, t: 'תודה רבה נטלי!! היה כיף, מועיל ומשעשע. לא הפסקנו לצחוק' },
+  { n: 2, w: 678, h: 295, t: 'תודה רבה נטלי המקסימה! דייקת, חידדת מתרגשת כבר להתחיל ליישם. אלופה!' },
+  { n: 3, w: 608, h: 192, t: 'היה מעניין והעלת לנו המון נקודות למחשבה. תודה רבה' },
+  { n: 4, w: 629, h: 191, t: 'תודה רבה נטלי!! היה מעניין, מלמד וממקד' },
+  { n: 5, w: 680, h: 191, t: 'היה מאוד מהנה ומלמד! תודה רבה, שבת שלום' },
+  { n: 6, w: 686, h: 192, t: 'תודה רבה לך על סדנה עשירה בתכנים ומלמדת' },
+  { n: 7, w: 686, h: 292, t: 'תודה רבה רבה, היה מעולה! בדיוק מה שהייתי צריכה לפני החזרה' },
+  { n: 8, w: 676, h: 140, t: 'תודה רבה על סדנא מדהימה!!!' }
+];
+const whens = [
+  { bg: '#A9DAD8', name: 'סדנת מזוג למשפחה', t: 'בשליש האחרון של ההריון הראשון', d: 'הלידה כבר קרובה, ועוד יש זמן ופניות לדבר.', f: 'בקבוצה או פרטי' },
+  { bg: '#F5EBC4', name: 'הדרכת הורים פרטנית', t: 'כשמרגישים שמשהו לא עובד', d: 'אני פה כדי להראות שאפשר אחרת.', f: 'בזום או פנים מול פנים' },
+  { bg: '#F5EBC4', name: 'הדרכת הורים בקבוצה', t: 'כשרוצים לשפר את החיים המשפחתיים', d: 'כדי שיהיה בבית נעים יותר, לילדים וגם לכם.', f: 'בזום, עם עוד הורים' },
+  { bg: '#D2C2E6', name: 'בוסט לקשר', t: 'כשההורות תופסת את כל המקום', d: 'או כשפשוט רוצים להתחזק ולהתקרב.', f: 'לזוגות, וגם בנופשי חברה' }
 ];
 const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const DM = 'https://ig.me/m/nathalie_kleinman';
 const check = `<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex:none;margin-top:4px"><circle cx="10" cy="10" r="10" fill="#3BA7A6"/><path d="M6 10.4l2.6 2.6L14 7.6" stroke="#FFFFFF" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const li = t => `<li style="display:flex;gap:10px;align-items:flex-start;padding:5px 0;font-size:17px">${check}<span>${esc(t)}</span></li>`;
-document.getElementById('ticker').innerHTML = words.concat(words, words).map(w =>
+document.getElementById('ticker').innerHTML = words.concat(words, words, words).map(w =>
   `<span style="font-family:'Rubik',sans-serif;font-weight:700;font-size:26px;padding:0 26px;white-space:nowrap;display:inline-flex;align-items:center;gap:26px">${esc(w)}<span style="width:10px;height:10px;border-radius:50%;background:#D2C2E6;display:inline-block"></span></span>`).join('');
 document.getElementById('gets').innerHTML = gets.map(li).join('');
 document.getElementById('topics').innerHTML = topics.map(li).join('');
 document.getElementById('pathcards').innerHTML = paths.map(p =>
-  `<a href="${p.href || DM}" class="lift" style="text-decoration:none;color:#2B3A3B;background:${p.bg};border-radius:28px;padding:28px 24px;display:flex;flex-direction:column;gap:10px;min-height:240px;box-sizing:border-box"><span style="font-size:15px;font-weight:700;color:#1D6B6D">${esc(p.who)}</span><span style="font-family:'Rubik',sans-serif;font-weight:800;font-size:25px;line-height:1.15">${esc(p.name)}</span><span style="font-size:16px;flex:1">${esc(p.d)}</span>${p.q ? `<span style="background:#FFFFFF;border-radius:16px 16px 16px 4px;padding:10px 14px;font-size:15px">“${esc(p.q)}”</span>` : ''}<span style="font-weight:700;color:#1D6B6D">${esc(p.go || 'כתבו לי ←')}</span></a>`).join('');
-document.getElementById('startcards').innerHTML = starts.map(s =>
-  `<div class="lift" style="background:${s.bg};border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:10px;min-height:230px"><span style="font-size:14px;font-weight:700;color:#1D6B6D">${esc(s.topic)}</span><strong style="font-family:'Rubik',sans-serif;font-weight:900;font-size:28px;line-height:1.1;color:#1D6B6D">${esc(s.name)}</strong><span style="font-size:17px;flex:1">${esc(s.d)}</span><div style="display:flex;flex-wrap:wrap;gap:10px"><a href="${s.video}" target="_blank" rel="noopener" style="text-decoration:none;font-weight:700;background:#FFFFFF;color:#1D6B6D;padding:10px 18px;border-radius:999px">▶ לסרטון</a><a href="${s.pdf}" download style="text-decoration:none;font-weight:700;background:#1D6B6D;color:#FFFFFF;padding:10px 18px;border-radius:999px">למדריך (PDF) ←</a></div></div>`).join('');
-document.getElementById('faqs').innerHTML = faq.map(f =>
-  `<details style="background:#FFFFFF;border:1px solid #EADFD6;border-radius:20px;padding:18px 22px;margin-bottom:12px"><summary style="font-family:'Rubik',sans-serif;font-weight:700;font-size:20px;color:#1D6B6D;cursor:pointer;min-height:44px;display:flex;align-items:center">${esc(f.q)}</summary><p style="margin:10px 0 0">${esc(f.a)}</p></details>`).join('');
+  `<a href="${p.href || DM}" class="lift pathcard" style="text-decoration:none;color:#2B3A3B;background:${p.bg};border-radius:28px;padding:28px 22px;box-sizing:border-box"><span style="font-size:15px;font-weight:700;color:#1D6B6D">${esc(p.who)}</span><span style="font-family:'Rubik',sans-serif;font-weight:800;font-size:22px;line-height:1.15">${esc(p.name)}</span><span style="font-size:16px;flex:1">${esc(p.d)}</span><span style="font-weight:700;color:#1D6B6D">${esc(p.go || 'כתבו לי ←')}</span></a>`).join('');
+document.getElementById('startcards').innerHTML = starts.map(s => {
+  const link = 'target="_blank" rel="noopener"';
+  const btn = 'text-decoration:none;font-weight:700;background:#1D6B6D;color:#FFFFFF;padding:11px 20px;border-radius:999px';
+  return `<div class="startcard" id="${s.id}"><a class="thumb" href="${s.video}" ${link} aria-label="לסרטון: ${esc(s.name)}"><img src="${s.thumb}" alt="" loading="lazy"><span class="play" style="background:${s.bg}"><svg width="20" height="22" viewBox="0 0 20 22" aria-hidden="true"><path d="M3 2l15 9-15 9z" fill="#1D6B6D" stroke="#1D6B6D" stroke-width="2" stroke-linejoin="round"/></svg></span></a><div style="flex:1;padding:36px 24px 24px;display:flex;flex-direction:column;align-items:flex-start;gap:10px"><span style="font-size:14px;font-weight:700;color:#1D6B6D;background:${s.bg};border-radius:999px;padding:3px 12px">${esc(s.topic)}</span><strong style="font-family:'Rubik',sans-serif;font-weight:800;font-size:25px;line-height:1.15;color:#1D6B6D">${esc(s.name)}</strong><span style="font-size:17px;line-height:1.5">${esc(s.d)}</span><div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:auto;padding-top:8px">${s.pdf ? `<a href="${s.pdf}" ${link} style="${btn}">למדריך ←</a>` : ''}<a href="${s.video}" ${link} style="font-weight:700;padding:11px 0">לסרטון</a></div></div></div>`;
+}).join('');
+// פתיחה ישירה על מדריך לפי סוף הקישור
+const jump = () => { const t = location.hash && document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView({ behavior: 'instant', block: 'start' }); };
+if (location.hash) { const h = location.hash; history.replaceState(null, '', location.pathname); location.replace(h); addEventListener('load', () => { jump(); setTimeout(jump, 500); }); }
+const Q = document.getElementById('quotes'), D = document.getElementById('qdots');
+const wide = matchMedia('(min-width: 820px)');
+let qi = 0; const playing = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+const show = n => { qi = n % Q.children.length; [...Q.children].forEach((e, i) => e.classList.toggle('on', i === qi)); [...D.children].forEach((e, i) => e.setAttribute('aria-current', i === qi)); };
+const build = () => {
+  const k = wide.matches ? 2 : 1, g = [];
+  for (let i = 0; i < quotes.length; i += k) g.push(quotes.slice(i, i + k));
+  Q.innerHTML = g.map(a => `<div class="q">${a.map(m => `<img src="images/msg-${m.n}.webp" width="${m.w}" height="${m.h}" alt="הודעת וואטסאפ: ${esc(m.t)}">`).join('')}</div>`).join('');
+  D.innerHTML = g.map((a, i) => `<button class="dot" type="button" aria-label="הודעות ${i + 1} מתוך ${g.length}"></button>`).join('');
+  [...D.children].forEach((e, i) => e.onclick = () => show(i));
+  show(0);
+};
+wide.addEventListener('change', build);
+setInterval(() => { if (playing && !document.hidden) show(qi + 1); }, 5000);
+build();
+document.getElementById('whens').innerHTML = whens.map(w =>
+  `<div class="whencard"><span style="font-size:14px;font-weight:700;color:#1D6B6D;background:${w.bg};border-radius:999px;padding:3px 12px">${esc(w.name)}</span><strong style="font-family:'Rubik',sans-serif;font-weight:800;font-size:23px;line-height:1.2;color:#1D6B6D">${esc(w.t)}</strong><span style="font-size:17px;line-height:1.5">${esc(w.d)}</span><span style="font-size:15px;color:#5E6B6C">${esc(w.f)}</span></div>`).join('');
 </script>
 </body>
 </html>
